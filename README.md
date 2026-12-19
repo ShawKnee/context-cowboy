@@ -1,6 +1,13 @@
 # Context Cowboy
 
-A skill that reads through your AI chats (and pasted or exported transcripts) and writes them up as one clear report — what was decided, what got built, and what's still open. Use it when you want to pull one or more conversations into a single write-up instead of rereading them all.
+Context Cowboy digs through your scattered AI conversations — past chats, pasted or exported transcripts, session logs — and writes them up as one clear report, so you can see what was decided, what got built, and what's still open without rereading everything. Use it when you say things like "pull everything we did on X into a report" or "go through my chats about Y and write it up."
+
+What it does that a plain "summarize this" won't:
+
+- **Separates decisions from suggestions.** Something the assistant floated and you never committed to is reported as a proposal, not a decision.
+- **Sweeps wide before writing.** It pulls from several chats and sources, not just the first one it finds, and lists any gaps it couldn't close.
+- **Picks the report shape from the evidence** (status, decision log, SOP) and drops sections with nothing real in them.
+- **Names its sources**, so you can check the work.
 
 ## Example
 
