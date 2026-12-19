@@ -11,39 +11,51 @@ A skill that digs through your scattered AI conversations (chats, pasted transcr
 
 ## Example
 
-**Input.** The first 30 turns of one real chat about a fabrication-software side project. Typos left in. The assistant's replies are left out here for length, but the skill reads them too.
+**Input.** A made-up exchange (no personal data), both sides shown, typos left in — so you can see the skill read an actual back-and-forth and tell the host's decisions apart from the assistant's suggestions.
 
-> **Me:** what should forge draft b doing better what stuck out to you.. becauese im gpt through browser so i can edit it
+> **Me:** ok were locking in the hootenanny for the 3rd saturday in sept, backyard, rain plan is the garage
 >
-> **Me:** it was jus supposed to b a logo it spit out this
+> **Assistant:** Got it — third Saturday in September, backyard, garage if it rains. Want me to keep track of the open logistics (sound, food, parking) as they come up?
 >
-> **Me:** haha i didnt notice i jus copied and shared *(after the assistant caught "DESION" in a tagline)*
+> **Me:** yeah. marcus said hed bring the PA but idk if its loud enough for like 40 ppl
 >
-> **Me:** i do have a gpt model that is set up for it jus doesnt have much run or usage jus us testing it out that one night it defintiely could b a thing id think for sure
+> **Assistant:** For ~40 people outdoors a small PA can come up short. You could rent a 500W powered speaker for the day as a backup — want me to look at options?
 >
-> **Me:** my dad runs apire for 3d relief cutting and it gave him step b y step walkthrough on all the settings
+> **Me:** maybe, havent decided. potluck not catered, im doing a signup sheet so we dont end up w 9 potato salads
 >
-> **Me:** jus uplaod image itll prolly tell you to gray scale it but i can give u all the digits and info
+> **Assistant:** A signup sheet split by category (mains, sides, dessert, drinks) keeps the potato salads down. I can draft one.
+>
+> **Me:** got the string lights up n tested, 2 strands reach the deck. need 1 more for the fence. still no idea on parking, neighbors were grumpy last year
+>
+> **Assistant:** Parking's worth settling early after last year. A few options: ask guests to carpool, reserve the church lot two blocks over, or give the neighbors a heads-up in advance. Which do you want to go with?
+>
+> **Me:** dunno yet
 
-**Output.** An excerpt of the report this input produces, in the skill's format:
+**Output.** The report the skill produces from the exchange above — nothing added that the conversation doesn't support:
 
-> ### Executive summary
-> Forge Draft is a GPT-based fabrication assistant that exists and works in a small way, but has seen little use. In the one test described, it walked a family member through the settings for 3D relief cutting in Aspire from an uploaded image. A logo and marketing flyer for it were generated in the same session. No product decisions were made in this excerpt.
+> ### Summary
+> The backyard "hootenanny" is locked for the third Saturday in September, garage as the rain plan, and food is settled as a potluck with a signup sheet. Two things are still open: whether the borrowed PA covers the crowd, and parking, which caused friction with neighbors last year.
 >
 > ### Current state
 > | Item | Status | Notes |
 > | --- | --- | --- |
-> | Forge Draft GPT | Built, lightly used | Tested for one night; little usage since |
-> | Aspire walkthrough | Worked in the test | Upload an image, get step-by-step settings; may suggest grayscale first |
-> | Logo | Done | A typo ("DESION") in the tagline was caught in review and fixed in the next version |
-> | Marketing flyer | Near-ready | Layout was tightened with a revised prompt; hero text size, preview labels and icon consistency still to adjust |
+> | Date & venue | Decided | Third Saturday in September, backyard; garage is the rain plan |
+> | Food | Decided | Potluck with a category signup sheet (mains / sides / dessert / drinks) |
+> | String lights | Partly done | Two strands up and tested; one more needed for the fence |
+> | Sound / PA | Open | Marcus offered his PA; unsure it covers ~40 people |
+> | Parking | Open | No plan yet; neighbors were unhappy last year |
 >
-> ### Decisions
-> None stated. The assistant proposed expanding the tool to produce the files themselves (toolpaths, cut lists, G-code) rather than only explaining steps. That is a **proposal**, not a decision.
+> ### Decisions (made by the host)
+> - Date, venue, and rain plan are set.
+> - Food will be a potluck with a signup sheet.
+>
+> ### Proposed, not decided (assistant's ideas, not yet taken up)
+> - Rent a 500W powered speaker as a sound backup — host said "maybe, havent decided."
+> - Parking options raised (carpool, reserve the church lot, or notify neighbors) — none chosen yet.
 >
 > ### Open questions
-> - What is the first thing a new user does when opening it? (Asked, not answered in this excerpt.)
-> - Does it cover software other than Aspire? (Asked, not directly answered.)
+> - Will Marcus's PA cover ~40 people, or is the rental needed?
+> - Which parking option will the host pursue?
 
 ## Install
 
