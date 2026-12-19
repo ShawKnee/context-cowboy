@@ -11,19 +11,9 @@ What it does that a plain "summarize this" won't:
 
 ## Example
 
-**The chat I gave it** (made-up, no personal info):
+**What I fed it:** a back-and-forth about planning a backyard party — nailing down the date and rain plan, sorting out a borrowed PA, food, and parking.
 
-> **Me:** locking the hootenanny for the 3rd sat in sept, backyard, garage if it rains
->
-> **Assistant:** Got it. Want me to track the open stuff — sound, food, parking?
->
-> **Me:** yeah. marcus has a PA but idk if its loud enough for 40 ppl. doing a potluck w a signup sheet. parking still a mess, neighbors were grumpy last year
->
-> **Assistant:** Could rent a 500W speaker as a backup if the PA's short. For parking, carpool or reserve the church lot?
->
-> **Me:** maybe on the speaker, havent decided. dunno on parking yet
-
-**What it produced:**
+**The summary it gave back:**
 
 > - **Decided:** date, venue, and garage rain plan; potluck with a signup sheet.
 > - **Proposed, not decided:** rent a 500W speaker; parking options (carpool or church lot).
