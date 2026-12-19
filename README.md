@@ -1,17 +1,10 @@
 # Context Cowboy
 
-A skill that digs through your scattered AI conversations (chats, pasted transcripts, session logs) and writes them up as one professional report, so you can see what was decided, what got built, and what's still open. Use it when you say things like "pull everything we did on X into a report" or "go through my chats about Y and write it up."
-
-## What makes it different from "summarize this chat"
-
-- It separates what you **decided** from what the assistant only **suggested**. A suggestion you reacted well to is reported as a proposal, not a decision.
-- It sweeps wide before writing: several searches, not one, and it lists any gaps it couldn't close.
-- It picks the report shape from the evidence (project status, decision log, SOP) and leaves out sections with nothing real in them.
-- It names the sources it mined, so you can check the work.
+A skill that reads through your AI chats (and pasted or exported transcripts) and writes them up as one clear report — what was decided, what got built, and what's still open. Use it when you want to pull one or more conversations into a single write-up instead of rereading them all.
 
 ## Example
 
-**Input.** A made-up exchange (no personal data), both sides shown, typos left in — so you can see the skill read an actual back-and-forth and tell the host's decisions apart from the assistant's suggestions.
+**The chat I gave it** (made-up, no personal info, typos left in):
 
 > **Me:** ok were locking in the hootenanny for the 3rd saturday in sept, backyard, rain plan is the garage
 >
@@ -31,7 +24,7 @@ A skill that digs through your scattered AI conversations (chats, pasted transcr
 >
 > **Me:** dunno yet
 
-**Output.** The report the skill produces from the exchange above — nothing added that the conversation doesn't support:
+**What it produced:**
 
 > ### Summary
 > The backyard "hootenanny" is locked for the third Saturday in September, garage as the rain plan, and food is settled as a potluck with a signup sheet. Two things are still open: whether the borrowed PA covers the crowd, and parking, which caused friction with neighbors last year.
@@ -59,11 +52,6 @@ A skill that digs through your scattered AI conversations (chats, pasted transcr
 
 ## Install
 
-**Claude Code:** copy the `context-cowboy` folder (it holds `SKILL.md` and a `references/` folder) into `~/.claude/skills/`, then restart Claude Code once. Call it with `/context-cowboy`, or just ask for a report from your chats and it should load on its own.
+**Claude Code:** copy the `context-cowboy` folder (it holds `SKILL.md` and a `references/` folder) into `~/.claude/skills/`, then restart Claude Code once. Call it with `/context-cowboy`, or just ask for a report from your chats.
 
-Other tools that read the same `SKILL.md` format can use the same folder.
-
-## Files
-
-- `context-cowboy/SKILL.md`: the skill
-- `context-cowboy/references/report-structure.md`: the report sections and quality checklist the skill points to
+Any tool that reads the same `SKILL.md` format can use the same folder.
